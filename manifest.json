@@ -1,0 +1,28 @@
+{
+  "slug": "tiktok-shop-creator-affiliate-clawback-arbit",
+  "name": "TikTok Shop Creator-Affiliate Clawback Arbitrage Auditor",
+  "platform": "tiktok",
+  "niche": "TikTok Shop & TikTok for Business • FinOps & Affiliate Risk Management",
+  "pitch_summary": "Automates the reconciliation of affiliate commissions against returned orders and shipping subsidy leakage, preventing overpayment of clawbacks by identifying non-recoverable margin erosion in real-time.",
+  "price_display": "R$ 249,90/mês",
+  "actions": [
+    "reconcile_affiliate_payouts",
+    "calculate_net_margin_post_return",
+    "flag_high_risk_affiliate_cohorts"
+  ],
+  "sample_payload": {
+    "order_id": "TT-998877665544",
+    "affiliate_id": "creator_88291",
+    "gross_commission_amount": 45.5,
+    "shipping_subsidy_cost": 12.2,
+    "return_status": "completed",
+    "is_clawback_eligible": true,
+    "crono_coins_balance": 1500
+  },
+  "scopes": [
+    "shop.order.read",
+    "shop.affiliate.read",
+    "ads.report.read"
+  ],
+  "payment_url": "https://buy.stripe.com/7sYcN79kdcWu5C433R9N131"
+}
